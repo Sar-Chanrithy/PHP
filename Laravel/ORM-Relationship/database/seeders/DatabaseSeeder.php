@@ -13,6 +13,9 @@ class DatabaseSeeder extends Seeder
             ProfileSeeder::class,
             CategorySeeder::class,
             ProductSeeder::class,
+            StudentSeeder::class,
+            CourseSeeder::class,
         ]);
     }
 }
+
