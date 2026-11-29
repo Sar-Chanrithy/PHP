@@ -1,5 +1,5 @@
 <main>
-    <table>
+    <table border="1">
         <thead>
             <tr>
                 <th>ID</th>
@@ -17,14 +17,19 @@
                     <td>{{ $product->name }}</td>
                     <td>{{ $product->price }}</td>
                     <td>{{ $product->stock }}</td>
-                    <td><img src="" alt="100px" alt="{{ $product->name }}">
+                    <td><img src="{{ asset('storage/' . $product->image) }}" alt="100px" alt="{{ $product->name }}">
                     </td>
                     <td>{{ $product->description }}</td>
                     <td>
                         <button href="">view</button>
-                        <button href="">edit</button>
-                        <form action="">
-                            <button>delete</button>
+                        <a href="{{ route('edit', $product->id) }}">edit</a>
+                        <form action="{{ route('destroy', $product->id) }}" method="post"
+                                onsubmit="return confirm('Do you want to delete this product?')">
+
+                                @csrf
+                                @method('DELETE')
+
+                                <button type="submit">Delete</button>
                         </form>
                     </td>
                 </tr>
