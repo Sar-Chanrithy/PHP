@@ -26,7 +26,7 @@ INNER JOIN orders on users.id = orders.user_id;
 
 
 -- LEFT JOIN
-select users.id as user_id,
+select users.id as user_i,
 users.name,
 orders.amount,
 orders.order_id
