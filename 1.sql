@@ -17,4 +17,4 @@ UPDATE users set age = 10,name = "kanha" where id =4;
 
 DELETE from users where id = 2;
 
-INSERT INTO users (age,points,name) value (11,33,"pheaktra");
+INSERT INTO users (age,points,name) value (11,33,"pheatra");
