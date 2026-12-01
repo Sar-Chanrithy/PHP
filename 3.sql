@@ -9,7 +9,7 @@ create table orders (
     FOREIGN KEY (user_id) REFERENCES users(id)
 );
 
-insert into orders (user_id,amount) value (1,30)
+insert into orders (user_id,amount) value (1,30),
 (3,20),
 (3,40),
 (5,80);
