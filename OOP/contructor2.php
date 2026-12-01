@@ -33,5 +33,5 @@ class product{
     }
 }
 
-$op = new product("rithys",30,2);
+$op = new product("rithy",30,2);
 $op->display();
