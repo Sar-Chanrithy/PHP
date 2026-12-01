@@ -13,7 +13,7 @@ select age,points from users where age<34 order by age desc limit 10;
 ALTER TABLE users
 ADD COLUMN name VARCHAR(100);
 
-UPDATE users set age = 10,name = "kanh" where id =4;
+UPDATE users set age = 10,name = "kanha" where id =4;
 
 DELETE from users where id = 2;
 
